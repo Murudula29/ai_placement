@@ -1,0 +1,247 @@
+/* 🎓 Student Management Dashboard - Modern & Polished */
+
+/* 🌈 Container */
+.student-management-container {
+  padding: 2rem;
+  background: linear-gradient(to bottom right, #f9fafb, #eef2ff);
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+/* 🏫 Header */
+.student-management-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.8rem;
+}
+
+.student-management-header h2 {
+  color: #1e3a8a;
+  font-size: 2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.student-management-header h2::before {
+  content: "🎓";
+  font-size: 1.8rem;
+  display: inline-block;
+  transform: translateY(2px);
+}
+
+/* 🔍 Search & Filter Bar */
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.6rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search-bar input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* Department Dropdown */
+.search-bar select {
+  padding: 0.7rem 1rem;
+  border-radius: 0.6rem;
+  border: 1px solid #cbd5e1;
+  background-color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search-bar select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* 🏆 Top Performers Button */
+.filter-btn {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  background-color: #4f46e5;
+  transform: scale(1.05);
+}
+
+.filter-btn.active {
+  background-color: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+}
+
+/* 📊 Table Styling */
+.table-container {
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+  background-color: transparent;
+}
+
+.student-table thead {
+  background-color: #4f46e5;
+  color: white;
+  border-radius: 10px;
+}
+
+.student-table th {
+  text-align: left;
+  padding: 1rem 1.2rem;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.student-table tbody tr {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease;
+}
+
+.student-table tbody tr:hover {
+  transform: scale(1.01);
+  background-color: #f9fafb;
+}
+
+.student-table td {
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid #e2e8f0;
+  color: #1e293b;
+  font-size: 0.95rem;
+}
+
+/* ✅ Resume Score Styling */
+.resume-score {
+  font-weight: bold;
+  text-align: center;
+}
+
+.resume-score.high {
+  color: #16a34a; /* green */
+}
+
+.resume-score.medium {
+  color: #eab308; /* yellow */
+}
+
+.resume-score.low {
+  color: #dc2626; /* red */
+}
+
+/* 🧠 Missing Skills */
+.missing-skills {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.missing-skills.none {
+  color: #10b981;
+  font-weight: 500;
+}
+
+/* 📥 Download Button */
+.download-btn {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.3s ease;
+  font-weight: 500;
+  box-shadow: 0 3px 6px rgba(79, 70, 229, 0.2);
+}
+
+.download-btn:hover {
+  background-color: #4338ca;
+  transform: scale(1.05);
+}
+
+/* 📄 No Resume Label */
+.no-resume {
+  color: #9ca3af;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* ❌ Empty Table State */
+.no-records {
+  text-align: center;
+  padding: 1rem;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 900px) {
+  .student-table th,
+  .student-table td {
+    font-size: 0.85rem;
+    padding: 0.75rem;
+  }
+
+  .student-management-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .filter-btn {
+    padding: 0.6rem 1rem;
+  }
+
+  .search-bar select,
+  .search-bar input {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .student-table {
+    font-size: 0.8rem;
+  }
+
+  .student-management-container {
+    padding: 1rem;
+  }
+
+  .search-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,68 @@
+{
+  
+  "name": "server",
+  
+  "version": "1.0.0",
+  
+  "main": "server.js",
+  
+  "scripts": {
+  
+    
+  "test": "echo \"Error: no test specified\" && exit 1"
+  
+  },
+  
+  "keywords": [],
+  
+  "author": "",
+  
+  "license": "ISC",
+  
+  "description": "",
+  
+  "dependencies": {
+  
+    
+  "@huggingface/inference": "^4.11.3",
+  
+    
+  "axios": "^1.13.2",
+  
+    
+  "cors": "^2.8.5",
+  
+    
+  "dayjs": "^1.11.19",
+  
+    
+  "dotenv": "^17.2.3",
+  
+    
+  "express": "^5.1.0",
+  
+    
+  "googleapis": "^165.0.0",
+  
+    
+  "groq-sdk": "^0.34.0",
+  
+    
+  "mammoth": "^1.11.0",
+  
+    
+  "mongoose": "^8.19.3",
+  
+    
+  "multer": "^2.0.2",
+  
+    
+  "nodemailer": "^7.0.10",
+  
+    
+  "pdf-parse": "^1.1.4"
+  
+  },
+  
+  "proxy": "http://localhost:5000"
+}
